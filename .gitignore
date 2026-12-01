@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+
+# Local embedded MongoDB data and binary cache
+backend/data/
+backend/.mongodb-binaries/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

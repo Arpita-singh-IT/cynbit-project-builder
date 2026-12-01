@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Manrope', system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .cynbit-card {
+    @apply bg-surface-lowest rounded-[2rem] border border-outline-variant/25 shadow-sm;
+  }
+
+  .cynbit-input {
+    @apply w-full bg-surface-low text-on-surface placeholder:text-outline rounded-full px-5 py-3.5 text-sm font-medium border border-transparent focus:border-primary focus:bg-surface-lowest focus:outline-none focus:ring-2 focus:ring-primary/15 transition-all;
+  }
+
+  .cynbit-textarea {
+    @apply w-full bg-surface-low text-on-surface placeholder:text-outline rounded-3xl px-5 py-4 text-sm font-medium border border-transparent focus:border-primary focus:bg-surface-lowest focus:outline-none focus:ring-2 focus:ring-primary/15 transition-all resize-y;
+  }
+
+  .cynbit-label {
+    @apply block text-[11px] font-extrabold uppercase tracking-[0.16em] text-on-surface-variant mb-2;
+  }
+}
